@@ -54,5 +54,51 @@ Just create run/debug configuration
 Already working in Java first thought of putting regExp
 
 #References
+Python lesson2  slides 
+Online python tutorial
+![](https://docs.python.org/3/tutorial/)
 
-Python lesson2  slides
+
+#Problem 2 – Organizing words
+Accept a sentence of words from user and display the following:
+
+a)	Middle word
+b)	Longest word in the sentence
+c)	Reverse all the words in sentence 
+
+#Features
+split, 
+
+#Configuration
+Install Python , pyCharm 
+
+# Input:
+Spider man movie is Awesome
+
+# Output:  
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/sentense_code.PNG)
+
+
+1. Define processSentence function
+2. Iterate through words print 1 to n-1 Middle words in the sentense
+3. Iterate through all the words compare length and set identify index of the long word
+4. Iterate through all the words use array ::-1 from python to each word in reverse
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/sentense_code.PNG)
+
+#Explain about the deployment
+Just create run/debug configuration
+
+#limitation
+Already working in Java first thought of putting regExp
+
+#References
+Python lesson2  slides, 
+online python tutorial
+![](https://docs.python.org/3/tutorial/)
+
+
+
+
+
+
