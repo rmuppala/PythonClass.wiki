@@ -79,6 +79,7 @@ Spider man movie is Awesome
 # Output:  
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/sentense_out.PNG)
 
+# Code Details
 
 1. Define processSentence function
 2. Iterate through words print 1 to n-1 Middle words in the sentense
