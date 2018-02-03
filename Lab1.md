@@ -20,7 +20,7 @@ Go through Array to check special char
 Install Python , pyCharm 
 
 # Input:
-Invalid password - m56&ypg
+Invalid password - m56&ypg, 
 Valid password  - superB0wl$reat
 
 
