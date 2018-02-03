@@ -97,12 +97,9 @@ None
 Python lesson2  slides, 
 Online python tutorial -https://docs.python.org/3/tutorial/
 
-#Problem 2 – Organizing words
-Accept a sentence of words from user and display the following:
+# Problem 3
 
-a)	Middle word
-b)	Longest word in the sentence
-c)	Reverse all the words in sentence 
+Write a Python program to find triplets in the list which gives the sum of zero.
 
 #Features
 split words with space, use len, range fuctions,iterate through array, use array reverse feature from python
