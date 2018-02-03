@@ -55,8 +55,7 @@ Already working in Java first thought of putting regExp
 
 # References
 Python lesson2  slides 
-Online python tutorial 
-![](https://docs.python.org/3/tutorial/)
+Online python tutorial -https://docs.python.org/3/tutorial/
 
 
 # Problem 2:
@@ -96,8 +95,7 @@ None
 
 # References
 Python lesson2  slides, 
-online python tutorial
-![](https://docs.python.org/3/tutorial/)
+Online python tutorial -https://docs.python.org/3/tutorial/
 
 
 
