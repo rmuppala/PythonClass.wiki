@@ -104,7 +104,7 @@ Write a Python program to find triplets in the list which gives the sum of zero.
 #Features
 split words with space, use len, range fuctions,iterate through array, use array reverse feature from python
 
-#Configuration
+# Configuration
 Install Python , pyCharm 
 
 # Input:
@@ -127,13 +127,13 @@ Install Python , pyCharm
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/triplets_code.PNG)
 
-#Explain about the deployment
+# Explain about the deployment
 Just create run/debug configuration
 
-#limitation
+# Limitation
 None
 
-#References
+# References
 Python lesson2  slides
 Online python tutorial -https://docs.python.org/3/tutorial/
 
