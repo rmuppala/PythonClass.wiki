@@ -137,6 +137,56 @@ None
 Python lesson2  slides
 Online python tutorial -https://docs.python.org/3/tutorial/
 
+# Problem 4
+
+Accept a list of students who are attending class “Python” and another list of students 
+who are attending class “Web Application”. Find the list of students who are attending both the classes.
+Also find the list of students who are not common in both the classes. 
+Print it.
+
+
+# Features
+split userid with space, iterate through array, element in list
+
+# Configuration
+Install Python , pyCharm 
+
+# Input:
+
+Student ids attending python class -  34 56 78 90 12 19 23
+Student ids attending web class  -     22 18 78 16 19 20 15 34 12 17
+
+
+# Output:  
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/students_out.PNG)
+
+1. Accept user ids attending python class , web class separated by space
+2. Find python user id and web userid using split function with space
+3. Initialize 2 lists one for common students and another for not common students 
+4. Iterate through Python userid list check if user exist in web user id list
+5. If python user ids exist in web user ids list then add to common list
+6. If python user ids exist in web user ids list then add to not common list
+7. Need to identify if any students from web user id list not in python list add to not common list
+8. Print user ids who attended both classes using common list
+9. Print user ids who not attended both classes using not common list
+
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/studetns_code.PNG)
+
+#E xplain about the deployment
+Just create run/debug configuration
+
+# Limitation
+None
+
+#References
+Python lesson2  slides
+Online python tutorial -https://docs.python.org/3/tutorial/
+
+
+
+
+
 
 
 
