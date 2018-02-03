@@ -97,6 +97,48 @@ None
 Python lesson2  slides, 
 Online python tutorial -https://docs.python.org/3/tutorial/
 
+#Problem 2 – Organizing words
+Accept a sentence of words from user and display the following:
+
+a)	Middle word
+b)	Longest word in the sentence
+c)	Reverse all the words in sentence 
+
+#Features
+split words with space, use len, range fuctions,iterate through array, use array reverse feature from python
+
+#Configuration
+Install Python , pyCharm 
+
+# Input:
+
+12 -5 7 -3 8 9 -2 0 -12 5 4
+
+# Output:  
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/triplets_output.PNG)
+
+
+1. Define try , exception to handle  char to num conversion error if user not entered number
+2. Accept numbers separated by a single space from user
+3. Check if minimum 3 numbers entered
+4. Convert all the numbers from string to num format
+5. Initialize tuple list
+6. Go through 3 loops first one i start from 0 go through all numbers, 
+   second one j start from i+1 go through all numbers, third one k start from j + 1 go through all numbers
+7. Add 3 numbers as tuple to tuple list if sum is zero
+8. Print all tuples which got sum zero
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/triplets_code.PNG)
+
+#Explain about the deployment
+Just create run/debug configuration
+
+#limitation
+None
+
+#References
+Python lesson2  slides
+Online python tutorial -https://docs.python.org/3/tutorial/
 
 
 
