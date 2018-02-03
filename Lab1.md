@@ -12,11 +12,11 @@ b)	Should have atleast one number
 c)	Should have atleast  one special character in [$@!*] 
 d)	Should have atleast  one lowercase and atleast  one uppercase character
 
-#Features
+# Features
 String operations, use string functions len, isnumeric, islower, isupper
 Go through Array to check special char
 
-#Configuration
+# Configuration
 Install Python , pyCharm 
 
 # Input:
@@ -25,10 +25,10 @@ Valid password  - superB0wl$reat
 
 
 # Output:  
-#Invalid Password
+# Invalid Password
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/passwd_output1.PNG)
 
-#Valid Password
+# Valid Password
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/passwd_output2.PNG)
 
 # Code Details
@@ -45,17 +45,17 @@ Explain the code
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/password_code.PNG)
 
-#Deployment Details
+# Deployment Details
 
 Just create run/debug configuration
 
-#Limitation
+# Limitation
 
 Already working in Java first thought of putting regExp
 
-#References
+# References
 Python lesson2  slides 
-Online python tutorial
+Online python tutorial 
 ![](https://docs.python.org/3/tutorial/)
 
 
@@ -87,13 +87,13 @@ Spider man movie is Awesome
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/sentense_code.PNG)
 
-#Explain about the deployment
+# Explain about the deployment
 Just create run/debug configuration
 
-#limitation
+# Limitation
 Already working in Java first thought of putting regExp
 
-#References
+# References
 Python lesson2  slides, 
 online python tutorial
 ![](https://docs.python.org/3/tutorial/)
