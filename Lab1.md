@@ -59,7 +59,7 @@ Online python tutorial
 ![](https://docs.python.org/3/tutorial/)
 
 
-#Problem 2:
+##Problem 2:
 
 Accept a sentence of words from user and display the following:
 
