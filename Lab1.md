@@ -77,7 +77,7 @@ Install Python , pyCharm
 Spider man movie is Awesome
 
 # Output:  
-![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/sentense_code.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/sentense_out.PNG)
 
 
 1. Define processSentence function
@@ -91,7 +91,7 @@ Spider man movie is Awesome
 Just create run/debug configuration
 
 # Limitation
-Already working in Java first thought of putting regExp
+None
 
 # References
 Python lesson2  slides, 
