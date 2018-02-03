@@ -68,7 +68,7 @@ b)	Longest word in the sentence
 c)	Reverse all the words in sentence 
 
 # Features
-split, 
+split words with space, use len, range fuctions,iterate through array, use array reverse feature from python
 
 # Configuration
 Install Python , pyCharm 
