@@ -23,10 +23,10 @@ Install Python , pyCharm
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/password_code.PNG)
 
 # Output:  
-Invalid Password
+#Invalid Password
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/passwd_output1.PNG)
 
-Valid Password
+#Valid Password
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/passwd_output2.PNG)
 
 # Explain the implementation including code snippet
