@@ -19,8 +19,10 @@ Go through Array to check special char
 #Configuration
 Install Python , pyCharm 
 
-# Input:
-![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/password_code.PNG)
+#Input
+Invalid password - m56&ypg
+Valid password  - superB0wl$reat
+
 
 # Output:  
 #Invalid Password
