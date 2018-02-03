@@ -29,7 +29,7 @@ Install Python , pyCharm
 #Valid Password
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/passwd_output2.PNG)
 
-# Explain the implementation including code snippet
+# Code Details
 Explain the code
 1. Ask user to enter the password 
 2. Get length of password
@@ -43,10 +43,10 @@ Explain the code
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/password_code.PNG)
 
-#Explain about the deployment
+#Deployment Details
 Just create run/debug configuration
 
-#limitation
+#Limitation
 Already working in Java first thought of putting regExp
 
 #References
