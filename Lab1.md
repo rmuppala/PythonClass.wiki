@@ -101,7 +101,7 @@ Online python tutorial -https://docs.python.org/3/tutorial/
 
 Write a Python program to find triplets in the list which gives the sum of zero.
 
-#Features
+# Features
 split words with space, use len, range fuctions,iterate through array, use array reverse feature from python
 
 # Configuration
@@ -173,13 +173,13 @@ Student ids attending web class  -     22 18 78 16 19 20 15 34 12 17
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/studetns_code.PNG)
 
-#E xplain about the deployment
+# Explain about the deployment
 Just create run/debug configuration
 
 # Limitation
 None
 
-#References
+# References
 Python lesson2  slides
 Online python tutorial -https://docs.python.org/3/tutorial/
 
