@@ -44,10 +44,13 @@ Explain the code
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/password_code.PNG)
 
 #Deployment Details
+
 Just create run/debug configuration
 
 #Limitation
+
 Already working in Java first thought of putting regExp
 
 #References
+
 Python lesson2  slides
