@@ -33,7 +33,7 @@ Valid password  - superB0wl$reat
 
 # Code Details
 Explain the code
-1. Ask user to enter the password 
+1. Accept password from user
 2. Get length of password
 3. Define boolean variables and set all the boolean variables to false
 4. Check length if length invalid set invalidLength true
