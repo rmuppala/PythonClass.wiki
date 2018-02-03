@@ -5,7 +5,7 @@
 Name: Trinada Rajeswari Muppala, Class Id: 32
 
 # Objective:
-#Problem 1 - Password Validation
+# Problem 1 - Password Validation
 Create validation password program , check following critiria
 a)	The password length should be in range 6-16 characters
 b)	Should have atleast one number
