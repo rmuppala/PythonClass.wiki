@@ -15,6 +15,7 @@ Install Python , pyCharm
 
 # Input
 Prompt user to enter the books , use for look exit when user entered ‘N’ to continue
+
 {'Chemistry': '42', 'Math': '66', 'Java': '33', 'Web': '22', 'Physics': '36'}
 
 # Output 
@@ -109,12 +110,14 @@ Install Python , pyCharm
 
 #Input
 Users details :  
+
 [{'name': 'Mary', 'email': 'mary@gmail.com', 'number': '9875674322'}, {'name': 'Tania', 'email': 'tania@mail.umkc.edu', 'number': '8889765431'}, {'name': 'Robert', 'email': 'robert@hotmail.com', 'number': '7654321890'}, {'name': 'Bill', 'email': 'bill@hotmail.com', 'number': '9345678291'}]
 
 
 # Output 
 
 New user details after modifying phone number :  
+
 [{'name': 'Mary', 'email': 'mary@gmail.com', 'number': '9875674322'}, {'name': 'Tania', 'email': 'tania@mail.umkc.edu', 'number': '8889765431'}, {'name': 'Robert', 'email': 'robert@hotmail.com', 'number': '9845676544'}, {'name': 'Bill', 'email': 'bill@hotmail.com', 'number': '9345678291'}]
 
  Full output
