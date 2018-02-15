@@ -204,7 +204,9 @@ Just create run/debug configuration
 online tutorials, python class slides
 
 
-# Problem 4 – Create 15 random numbers between 0 to 20 and print most frequest number in the list
+# Problem 4 
+
+ Create 15 random numbers between 0 to 20 and print most frequest number in the list
 
 # Features : numpy
 
@@ -220,7 +222,7 @@ online tutorials, python class slides
     Frequest number in the list:
     8
 
-![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/Lab2_4output.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab2/Documentation/Lab2_4output.PNG)
 
 # Explain the code
 
@@ -240,7 +242,7 @@ print("Frequest number in the list:")
 
 print(npy.bincount(rnums).argmax())
 
-![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/Lab2_4code.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab2/Documentation/Lab2_4code.PNG)
 
 # Explain about the deployment
 
@@ -250,4 +252,5 @@ Just create run/debug configuration
 
    Just learning numpy don’t know much limitation. 
 
-References –online tutorials, python class slides
+#References 
+online tutorials, python class slides
