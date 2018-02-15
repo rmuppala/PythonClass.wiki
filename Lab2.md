@@ -83,7 +83,7 @@ Books can buy in range  35   50   ['Chemistry', 'Physics']
   
   print("Books can buy in range " ,  min, " " , max , " ", blist)
 
-
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab2/Documentation/Lab2_1code.PNG)
 
 # Explain about the deployment
 
@@ -98,3 +98,103 @@ Just create run/debug configuration
 # References –
 Python lesson2  slides, 
 online tutorials
+
+# Problem 2 – Modify contact number for one user
+
+# Features
+Functions, main, dictionary, len
+
+# Configuration
+Install Python , pyCharm
+
+#Input
+Users details :  
+[{'name': 'Mary', 'email': 'mary@gmail.com', 'number': '9875674322'}, {'name': 'Tania', 'email': 'tania@mail.umkc.edu', 'number': '8889765431'}, {'name': 'Robert', 'email': 'robert@hotmail.com', 'number': '7654321890'}, {'name': 'Bill', 'email': 'bill@hotmail.com', 'number': '9345678291'}]
+
+
+# Output 
+
+New user details after modifying phone number :  
+[{'name': 'Mary', 'email': 'mary@gmail.com', 'number': '9875674322'}, {'name': 'Tania', 'email': 'tania@mail.umkc.edu', 'number': '8889765431'}, {'name': 'Robert', 'email': 'robert@hotmail.com', 'number': '9845676544'}, {'name': 'Bill', 'email': 'bill@hotmail.com', 'number': '9345678291'}]
+
+ Full output
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab2/Documentation/Lab2_2output.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab2/Documentation/Lab2_2output2.PNG)
+
+
+# Explain the code:
+
+1. Define function pass users list, name of the user contact to change and contact number
+
+   def modifyContact(contList, name, phno):
+   
+    for cont in contList:
+    
+        if(cont["name"] == name):
+        
+            cont["number"] = phno
+            
+2.	Create main 
+
+3.	Start with cont is ‘Y’
+
+4.	Use while loop and get all user details name, number, email continue the loop until user entered ‘N’.  Each user details create as dictionary and add to users list
+
+    def main():
+    
+    cont='Y'
+    
+    contList = list()
+
+    while cont == 'Y':   #Read user details
+    
+        contDetl = dict() #each user details
+        
+        name = input("Enter username  " )
+        
+        phno = input("Enter contat number : " )
+        
+        if(len(phno) != 10): #exit if phone number is not 10 digits
+        
+            print("Phone number should be 10 digit")
+            
+            exit()
+        email = input("Enter email id")
+        
+        contDetl["name"] = name
+        
+        contDetl["number"] = phno
+        
+        contDetl["email"] = email
+        
+        contList.append(contDetl) #create users list
+        
+        cont = input("Do you want to continue 'Y/N' ")
+
+5.   Get the name of the user and contact number to modify
+
+     contName = input("Enter contact name to modify contact number")
+     
+      newph = input("Enter new contact number for " + contName)
+
+6.  Print users list, Update user contact by calling the function modifyContact  and print the new contacts list
+
+	print("Users details : " , contList)
+
+	modifyContact(contList, contName, newph)
+
+	print("New user details after modifying phone number : " , contList)
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab2/Documentation/Lab2_2code.PNG)
+
+#Explain about the deployment
+Just create run/debug configuration
+
+#Limitation:
+•	Main program will not execute automatically need to if __name__ == "__main__":
+
+•	Python function argument is call by Reference, needs to be careful. Original list is getting modified 
+
+#References –
+online tutorials, python class slides
