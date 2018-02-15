@@ -15,6 +15,7 @@ Install Python , pyCharm
 
 # Input
 Prompt user to enter the books , use for look exit when user entered ‘N’ to continue
+
 {'Chemistry': '42', 'Math': '66', 'Java': '33', 'Web': '22', 'Physics': '36'}
 
 # Output 
@@ -24,8 +25,6 @@ Books can buy in range  35   50   ['Chemistry', 'Physics']
 # Full output
 
 Enter book name  
-import sys; print('Python %s on %s' % (sys.version, sys.platform))
-sys.path.extend(['C:\\Users\\mraje_000\\Documents\\pythonclass\\Python_Lesson4_SourceCode', 'C:/Users/mraje_000/Documents/pythonclass/Python_Lesson4_SourceCode'])
 Java
 Enter price : >? 33
 Do you want to continue 'Y/N' >? Y
@@ -50,6 +49,7 @@ PyDev console: starting.
 # Explain the code:
 
 1.Define function pass books details , min , max range and get books has price within the range of min and max value, return books list fall in that range
+
    def bookscanbuy( books , minRange, maxRange):
     bookslist = []
     print("Books Details " , books)
@@ -60,8 +60,11 @@ PyDev console: starting.
     return bookslist
 
 2.Create main 
+
 3.Start with cont is ‘Y’
+
 4.Define dictionary
+
 5.Use while loop to read book name, price continue the loop until user entered ‘N’
     def main():
     cont='Y'
@@ -91,4 +94,5 @@ Just create run/debug configuration
 •	Books price, min range, max range are dynamic type if user entered non numeric value will get run time error
 
 
-# References –Python lesson2  slides, online tutorials
+# References 
+Python lesson2  slides, online tutorials
