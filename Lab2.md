@@ -23,9 +23,8 @@ Prompt user to enter the books , use for look exit when user entered ‘N’ to 
 Books can buy in range  35   50   ['Chemistry', 'Physics']
 
 # Full output
-
-Enter book name  
-Java
+<br>
+Enter book name:Java
 Enter price : >? 33
 Do you want to continue 'Y/N' >? Y
 Enter book name  >? Web
@@ -45,7 +44,7 @@ What is the maximum price you can a buy a book >? 50
 Books Details  {'Chemistry': '42', 'Math': '66', 'Java': '33', 'Web': '22', 'Physics': '36'}
 Books can buy in range  35   50   ['Chemistry', 'Physics']
 PyDev console: starting.
-
+</br>
 # Explain the code:
 
 1.Define function pass books details , min , max range and get books has price within the range of min and max value, return books list fall in that range
