@@ -96,7 +96,7 @@ Just create run/debug configuration
 •	Books price, min range, max range are dynamic type if user entered non numeric value will get run time error
 
 
-# References –
+# References 
 Python lesson2  slides, 
 online tutorials
 
@@ -192,15 +192,15 @@ Robert phone number changed from 7654321890 to 9845676544
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab2/Documentation/Lab2_2code.PNG)
 
-#Explain about the deployment
+# Explain about the deployment
 Just create run/debug configuration
 
-#Limitation:
+# Limitation:
 •	Main program will not execute automatically need to if __name__ == "__main__":
 
 •	Python function argument is call by Reference, needs to be careful. Original list is getting modified 
 
-#References –
+# References 
 online tutorials, python class slides
 
 
@@ -252,5 +252,5 @@ Just create run/debug configuration
 
    Just learning numpy don’t know much limitation. 
 
-#References 
+# References 
 online tutorials, python class slides
