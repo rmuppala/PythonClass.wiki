@@ -202,3 +202,52 @@ Just create run/debug configuration
 
 #References –
 online tutorials, python class slides
+
+
+# Problem 4 – Create 15 random numbers between 0 to 20 and print most frequest number in the list
+
+# Features : numpy
+
+# Configuration:  Install Python , pyCharm
+
+# Input
+
+   Random numbers generated using numpy
+   [ 7  8  5  8 17 16 19  0 15  8 16  6  7 18 12]
+
+# Output 
+
+    Frequest number in the list:
+    8
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/Lab2_4output.PNG)
+
+# Explain the code
+
+1.	Import numpy, and generate random integer numbers
+
+import numpy as npy
+
+rnums = npy.random.randint(0, 20, 15)
+
+print("Numbers List:")
+
+print(rnums)
+
+2.	Call numpy bincount method Counts number of occurrences of each value in array, call argmax which provides the maximum value which number occurs the most
+
+print("Frequest number in the list:")
+
+print(npy.bincount(rnums).argmax())
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/Lab2_4code.PNG)
+
+# Explain about the deployment
+
+Just create run/debug configuration
+
+# Limitation:
+
+   Just learning numpy don’t know much limitation. 
+
+References –online tutorials, python class slides
