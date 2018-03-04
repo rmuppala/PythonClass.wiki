@@ -111,7 +111,7 @@ for i in range(0, len(sentences)):
 
 print(summary)
 
-![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/Lab3_3.py)
+[Link to source Code](https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/Lab3_3.py)
 
 # Explain about the deployment
 
