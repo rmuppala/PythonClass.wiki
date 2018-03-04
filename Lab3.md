@@ -64,7 +64,7 @@ bgs = nltk.bigrams(words)
 
 4. Calculate the word frequency (bi-gram frequency) of the words (bi-grams)
 
-# findout the frequency of the bigrams
+#findout the frequency of the bigrams
 
 fdist = nltk.FreqDist(bgs)
 
