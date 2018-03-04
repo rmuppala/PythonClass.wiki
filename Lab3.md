@@ -122,4 +122,5 @@ Install NLTK, download all the dependencies
 
 When reading the data direct from wiki content got period very minimal places. Multiple lines become has sentence.
 
-# References –online tutorials, NLTK in class slides
+# References 
+online tutorials, NLTK in class slides
