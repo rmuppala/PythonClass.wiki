@@ -100,10 +100,11 @@ sentences = sent_tokenize(text)
 print("\nSummary of sentenses got most repeating bigrams \n ")
 
 
-
 for i in range(0, len(sentences)):
 
-    if (slist[0] in sentences[i].lower() or slist[1] in sentences[i].lower() or slist[2] in sentences[i].lower() or
+    if (slist[0] in sentences[i].lower() or slist[1] in sentences[i].lower() 
+
+        or slist[2] in sentences[i].lower() or
     
         slist[3] in sentences[i].lower() or slist[4] in sentences[i].lower()) :
         
@@ -111,7 +112,7 @@ for i in range(0, len(sentences)):
 
 print(summary)
 
-[Link to source Code](https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/Lab3_3.py)
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/Lab3_3.py
 
 # Explain about the deployment
 
