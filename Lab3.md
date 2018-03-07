@@ -25,12 +25,12 @@ admission.csv got GPA score, GMAT score, status (admitted, notadmit, border) –
 
 # Output:
 
-LDA , Logistic regression accuracy for 5 iterations with 2 classifications
+LDA , Logistic regression accuracy for 5 iterations with 2 classifications. 
 For 2 classifications both LDA and Logistic regression got good stable accuracy for 5 iterations. 
  
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/LDA_Log_out.PNG)
 
-LDA , Logistic regression accuracy for 5 iterations with 3 classifications
+LDA , Logistic regression accuracy for 5 iterations with 3 classifications. 
 For 3 classifications only LDA accuracy is stable for each iteration, Logistic Regression accuracy is very variance 
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/LDA_Log_out1.PNG)
