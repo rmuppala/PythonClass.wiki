@@ -49,7 +49,7 @@ x = dataset.iloc[:, 0:2].values
 
 y = dataset.iloc[:, 2].values
 
-2.	For 5 iteration split the test and train data and build LDA , Logistic regression models , find out accuracy with test data
+2.	For 5 iteration split the data to train and test  80% , 20% and build LDA , Logistic regression models , find out accuracy with test data
 
 for i in range(0,5):
 
