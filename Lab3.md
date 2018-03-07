@@ -4,8 +4,84 @@
 # Author 
 Name: Trinada Rajeswari Muppala, Class Id: 32
 
-# Objective:
-Problem 3 : Find most repeating top 5 bigrams in the text input file sentences and summarize
+# Problem 1:  
+Use own data set find out LDA provide the convincible explanation about LDA and Logistic Regression
+
+# Features: LDA , Logistic Regression
+
+# Configuration: 
+Install sklearn, pandas
+
+# Input:  
+
+admission.csv , admission2.csv 
+
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/data/admission.csv
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/data/admission2.csv
+
+
+admission2.csv got GPA score, GMAT score, status (admitted, notadmit)  - 2 classifications
+admission.csv got GPA score, GMAT score, status (admitted, notadmit, border) – 3 classifications
+
+# Output:
+
+LDA , Logistic regression accuracy for 5 iterations with 2 classifications
+For 2 classifications both LDA and Logistic regression got good stable accuracy for 5 iterations. 
+ 
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/LDA_Log_out.PNG)
+
+LDA , Logistic regression accuracy for 5 iterations with 3 classifications
+For 3 classifications only LDA accuracy is stable for each iteration, Logistic Regression accuracy is very variance 
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/LDA_Log_out1.PNG)
+
+
+
+# Explain the code:
+
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/Lab3_1_LDA.py
+
+1.	Read the input data from admission.csv / admission2.csv. Identify the independent features x and dependent variable y dataset 
+
+dataset = pd.read_csv('admission2.csv')
+
+x = dataset.iloc[:, 0:2].values
+
+y = dataset.iloc[:, 2].values
+
+2.	For 5 iteration split the test and train data and build LDA , Logistic regression models , find out accuracy with test data
+
+for i in range(0,5):
+
+    x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.2)
+
+    #LDA
+    
+    lda = LDA(n_components = 2)
+    
+    lda.fit_transform(x_train, y_train)
+    
+    y_pred = lda.predict(x_test)
+    
+    print(i , "LDA accuracy                 = " ,lda.score(x_test,y_test))
+
+    #LogisticRegression
+    
+    model=LogisticRegression()
+    
+    model.fit(x_train,y_train)
+    
+    y_pred = model.predict(x_test)
+    
+    print(i , "Logistic Regression accuracy = " ,model.score(x_test,y_test))
+
+
+# References:  Online tutorial
+
+
+# Problem 3 : 
+
+Find most repeating top 5 bigrams in the text input file sentences and summarize
 
 # Features
 NLTK ,WordNetLennatizer, Word Tokenizer, Sentence Tokenizer, Bigrams, FreqDist, Dictionary, List, 
@@ -23,6 +99,8 @@ https://github.com/rmuppala/PythonClass/blob/master/Lab3/data/cancer.txt
 https://www.themmrf.org/multiple-myeloma/what-is-multiple-myeloma/blood-cancers/
 
 # Output 
+
+Top 5 bigrams and the sentences from cancer.txt which got top 5 bigrams.
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/biagrams_output.PNG)
 
