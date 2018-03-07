@@ -79,6 +79,75 @@ for i in range(0,5):
 # References:  Online tutorial
 
 
+Implement SVM , apply SVM Linear Kernel , RBF kernel
+
+# Features
+SVM
+
+
+# Configuration
+Install sklearn package
+
+# Input
+Iris dataset
+
+# Output 
+
+RBF SVC  got high accuracy than Linear SVC
+
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/svm_out.PNG)
+
+
+
+# Explain the code:
+
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/lab3_2svm.py
+
+1.	Use datasets to load iris data, get data and target
+
+irisdatasets=datasets.load_iris()
+
+x=irisdatasets.data
+
+y=irisdatasets.target
+
+2.	Split training and test data 80% and 20%
+
+
+#split the data for training and testing
+
+x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.2)
+
+3.	Create svm model using linear kernel  using training data findout accuracy using test data
+
+
+svcl = svm.SVC(kernel='linear')
+
+svcl.fit(x_train, y_train)
+
+print("SVC Accuracy Linear Kernal  = ", svcl.score(x_test,y_test))
+
+4.	Create svm model using Rbf kernel  using training data findout accuracy using test data
+
+
+svcr = svm.SVC(kernel='rbf')
+
+svcr.fit(x_train, y_train)
+
+print("SVC Accuracy RBF Kernal    = ",svcr.score(x_test,y_test))
+
+
+# Explain about the deployment :
+
+Install sklearn , run program 
+
+# Limitation:
+
+
+# References :
+
+Online tutorials,  In class slides
+
 # Problem 3 : 
 
 Find most repeating top 5 bigrams in the text input file sentences and summarize
