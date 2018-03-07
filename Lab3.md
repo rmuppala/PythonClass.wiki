@@ -28,6 +28,7 @@ https://www.themmrf.org/multiple-myeloma/what-is-multiple-myeloma/blood-cancers/
 
 # Explain the code
 
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/Lab3_3.py
 
 
 1. Read the file
@@ -114,7 +115,7 @@ for i in range(0, len(sentences)):
 
 print(summary)
 
-https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/Lab3_3.py
+
 
 # Explain about the deployment
 
