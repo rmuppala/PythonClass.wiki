@@ -18,6 +18,8 @@ Install Python , pyCharm, install NLTK, download all related NLTK packages
 # Input
 Captured blood cancers, complications, diagnosis from below website to Cancer.txt
 
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/data/cancer.txt
+
 https://www.themmrf.org/multiple-myeloma/what-is-multiple-myeloma/blood-cancers/
 
 # Output 
