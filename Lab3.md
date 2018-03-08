@@ -302,7 +302,7 @@ When K is small, we are restraining the region of a given prediction and forcing
 A higher K averages more voters in each prediction and hence is more resilient to outliers. Larger values of K will have smoother decision boundaries which means lower variance but increased bias.
 
  
-![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/knn_out.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/knn_out.PNG)
 
 # Explain the code
 
