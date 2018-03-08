@@ -93,7 +93,7 @@ Iris dataset
 
 # Output 
 
-RBF SVC  got high accuracy than Linear SVC
+When iterate 5 times and find out the SVC accuracy using SVC linear RBF kernal. few times RBF model got good accuracy
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/Lab3/Documentation/svm_out.PNG)
 
@@ -111,12 +111,11 @@ x=irisdatasets.data
 
 y=irisdatasets.target
 
-2.	Split training and test data 80% and 20%
+2.Iterate 5 times , Split training and test data 80% and 20% . Build SVC using linear and RBF kernal findout accuracy
 
-
-#split the data for training and testing
-
-x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.2)
+for i in range (1,6):
+    # split the data for training and testing
+    x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.2)
 
 3.	Create svm model using linear kernel  using training data findout accuracy using test data
 
