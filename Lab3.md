@@ -273,3 +273,73 @@ When reading the data direct from wiki content got period very minimal places. M
 
 # References 
 online tutorials, NLTK in class slides
+
+
+
+# Problem 4 :
+Implement k nearest neighbour algorithm with 1,10,20,30,40,50  K values
+
+# Features:  
+Knn
+
+# Configuration : 
+Install sklearn package
+
+# Input: 
+admission.csv
+
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/data/admission.csv
+
+# Output :   
+
+Knn output with different k values  when k-20 giving little bit high accuracy
+
+
+When K is small, we are restraining the region of a given prediction and forcing our classifier to be “more blind” to the overall distribution. A small value for K provides the most flexible fit, which will have low bias but high variance
+
+A higher K averages more voters in each prediction and hence is more resilient to outliers. Larger values of K will have smoother decision boundaries which means lower variance but increased bias.
+
+ 
+![](https://github.com/rmuppala/PythonClass/blob/master/Lab1/Documentation/knn_out.PNG)
+
+# Explain the code
+
+https://github.com/rmuppala/PythonClass/blob/master/Lab3/source/lab3_4knn.py
+
+1.	Read admission.csv file which got GRE, GMAT , Classification (admin, notadmit,border)
+
+dataset = pd.read_csv('admission.csv')
+
+x = dataset.iloc[:, 0:2].values
+
+y = dataset.iloc[:, 2].values
+
+2.	Split the data 80, 20 training and test 
+
+x_train,x_test,y_train,y_test=train_test_split(x,y,test_size=0.2)
+
+3.	Build knn for different k value 1,10,20,30,40,50 with training data, use test data predict classification and find the accuracy
+
+k_range=[1,10,20,30,40,50]
+
+scores=[]
+
+for k in k_range:
+
+    knn=KNeighborsClassifier(n_neighbors=k)
+    
+    knn.fit(x_train,y_train)
+    
+    y_pred=knn.predict(x_test)
+    
+    scores.append(metrics.accuracy_score(y_test,y_pred))
+
+
+# Explain about the deployment
+
+Install sklearn , run program 
+
+ Limitation:
+
+# References 
+online tutorials, In class slides
