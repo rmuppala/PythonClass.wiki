@@ -76,8 +76,10 @@ for i in range(0,5):
     print(i , "Logistic Regression accuracy = " ,model.score(x_test,y_test))
 
 
-# References:  Online tutorial
+# References:  
+Online tutorial
 
+# Problem 2
 
 Implement SVM , apply SVM Linear Kernel , RBF kernel
 
