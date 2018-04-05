@@ -14,7 +14,7 @@ Using tensorflow find Logistic regression for weather data.
 
 1.	Read Kc weather data. Preprocess data by removing the date field. Replace Events ‘Snow’, ‘Rain' with 0,1 . Split the data train and test 80% and 20%
 
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/code1.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/code1.png)
 
 2.	Define weights and bias. Define loss function, set Gradeintdescentoptimizer to minimize the loss
 
