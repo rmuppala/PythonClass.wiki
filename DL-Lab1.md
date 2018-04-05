@@ -1,4 +1,4 @@
-## [Link to source code](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Source)
+## [Link to source code](https://github.com/rmuppala/PythonClass/tree/master/DLLab1)
 
 ## Author 
 
