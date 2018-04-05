@@ -4,9 +4,11 @@
 
 Name: Trinada Rajeswari Muppala, Class Id: 32
 
-## Introduction: Using tensorflow find Logistic regression for weather data.
+## Introduction: 
+Using tensorflow find Logistic regression for weather data.
 
-## Objectives:  Build Logistic Regression using KC weather data. Tune the model for good accuracy
+## Objectives: 
+ Build Logistic Regression using KC weather data. Tune the model for good accuracy
 
 ## Approaches/Methods:
 
