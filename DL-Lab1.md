@@ -21,14 +21,15 @@ Using tensorflow find Logistic regression for weather data.
 Set Hyper parameters , learning rate, batch size, epochs
 
 
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/code2.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/code2.png)
 
 3.	Tune the model with multiple epochs with batch size data and learning rate. Find the weights and bais using gradient for minimal loss. Find out the accuracy for training data and test data
 
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/code3.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/code2.png)
 
 ## WorkFlow:
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/workflow.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/workflow.PNG)
+
 
 ## Data Sets:
 
