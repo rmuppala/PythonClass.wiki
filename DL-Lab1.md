@@ -38,13 +38,21 @@ https://github.com/rmuppala/PythonClass/blob/master/DLLab1/data/kc_weather_srt1.
 KC Weather data got the following observation 
 
 Date	
+
 Temp.F	
-Dew_Point.F	
+
+Dew_Point.F
+	
 Humidity.percentage	
-Sea_Level_Press.in	
+
+Sea_Level_Press.in
+	
 Visibility.mi	
+
 Wind.mph	
-Precip.in	
+
+Precip.in
+
 Events (Snow or Rain)
 
 ## Parameters:
@@ -56,10 +64,10 @@ Hyper parameters learning rate, batch size, epochs
 
 Changed hyper parameters learning rate, batch size and epochs observed the accuracy for the training and test data.
 
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/accuracy.PNG)
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/accuracy2.PNG)
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/accuracy3.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/accuracy.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/accuracy2.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/accuracy3.PNG)
 
 ## Conclusion
 
-![](https://github.com/rmuppala/PythonClass/tree/master/DLLab1/Documentation/conclusion.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/conclusion.PNG)
