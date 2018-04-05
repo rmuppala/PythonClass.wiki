@@ -67,7 +67,7 @@ Changed hyper parameters learning rate, batch size and epochs observed the accur
 ![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/accuracy.PNG)
 ![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/accuracy2.PNG)
 ![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/accuracy3.PNG)
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/tenserflow.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab1/Documentation/tensorboard.PNG)
 
 ## Conclusion
 
