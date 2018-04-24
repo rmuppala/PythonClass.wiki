@@ -4,9 +4,13 @@
 
 Name: Trinada Rajeswari Muppala, Class Id: 32
 
-## Introduction: Multiclass text classification using CNN.
+## Introduction: 
 
-## Objectives:  Use Amazon baby products review data predict the overall rating using reviewText
+Multiclass text classification using CNN.
+
+## Objectives:  
+
+Use Amazon baby products review data predict the overall rating using reviewText
 
 ## Approaches/Methods:
 
