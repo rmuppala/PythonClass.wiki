@@ -17,9 +17,9 @@ Use Amazon baby products review data predict the overall rating using reviewText
 1.	Load data and label (reviewText, overall) from baby_review.zip
 
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/code1.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code1.png)
 
 2.	Define place holders, weight Bias
 
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/code2.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code2.png)
