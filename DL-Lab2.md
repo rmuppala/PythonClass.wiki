@@ -28,7 +28,7 @@ Use Amazon baby products review data predict the overall rating using reviewText
 
 3.	Define cnn with strides 1 , activation function ReLU , and maximum pool
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code3.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code3.png)
 
 4.Define dropout
 
