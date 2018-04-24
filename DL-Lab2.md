@@ -54,3 +54,27 @@ Use Amazon baby products review data predict the overall rating using reviewText
 
 Amazon baby review data 
 https://www.kaggle.com/roopalik/amazon-baby-dataset/data
+
+## Parameters:
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/work_flow.PNG)
+
+Activation function – ReLu , Pooling – Maximum pooling
+
+## Evaluation and Discussion:
+
+Trained with learning rate  with 0.01
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/result_new1.PNG)
+
+Trained with learning rate  with 0.03 
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/result_new2.PNG)
+
+## Conclusion
+
+Learning rate with 0.03 improved accuracy to 0.75
+
+## Tensor Board
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/tensor_board.PNG)
