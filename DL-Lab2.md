@@ -47,7 +47,7 @@ Use Amazon baby products review data predict the overall rating using reviewText
 ![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code7.PNG)
 
 ## WorkFlow:
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/workflow.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/work_flow.PNG)
 
 
 ## Data Sets:
