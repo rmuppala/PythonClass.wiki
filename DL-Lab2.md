@@ -40,7 +40,7 @@ Use Amazon baby products review data predict the overall rating using reviewText
 
 6. Train model
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code8.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code6.PNG)
 
 7. Test Mode
 
