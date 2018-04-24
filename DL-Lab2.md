@@ -69,7 +69,7 @@ Trained with learning rate  with 0.01
 
 Trained with learning rate  with 0.03 
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/result_new2.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/results_new2.PNG)
 
 ## Conclusion
 
