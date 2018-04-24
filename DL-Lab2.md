@@ -28,23 +28,23 @@ Use Amazon baby products review data predict the overall rating using reviewText
 
 3.	Define cnn with strides 1 , activation function ReLU , and maximum pool
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code3.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code3.PNG)
 
 4.Define dropout
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code4.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code4.PNG)
 
 5. Define Gradient – reduce mean loss
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code5.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code5.PNG)
 
 6. Train model
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code6.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code8.PNG)
 
 7. Test Mode
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code7.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code7.PNG)
 
 ## WorkFlow:
 ![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/workflow.PNG)
