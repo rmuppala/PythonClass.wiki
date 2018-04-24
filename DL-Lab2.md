@@ -23,3 +23,34 @@ Use Amazon baby products review data predict the overall rating using reviewText
 
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code2.png)
+
+
+
+3.	Define cnn with strides 1 , activation function ReLU , and maximum pool
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code3.png)
+
+4.Define dropout
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code4.png)
+
+5. Define Gradient – reduce mean loss
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code5.png)
+
+6. Train model
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code6.png)
+
+7. Test Mode
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/cnn_code7.png)
+
+## WorkFlow:
+![](https://github.com/rmuppala/PythonClass/blob/master/DLLab2/Documentation/workflow.PNG)
+
+
+## Data Sets:
+
+Amazon baby review data 
+https://www.kaggle.com/roopalik/amazon-baby-dataset/data
