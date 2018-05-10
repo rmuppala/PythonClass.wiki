@@ -42,7 +42,7 @@ Objectives:  Use Amazon baby products review data, crated rating 5,4 as positive
 ![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code7.png)
 
 ## WorkFlow:
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/workflow.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/workflow.PNG)
 
 
 ## Data Sets:
