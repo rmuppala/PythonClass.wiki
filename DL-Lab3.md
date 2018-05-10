@@ -20,23 +20,23 @@ Objectives:  Use Amazon baby products review data, crated rating 5,4 as positive
 
 3.	Define weight, bias. Define loss, accuracy.
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code3.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code3.png)
 
 4. Define CNN. Define activation , max pool , optimizer for CNN
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code4.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code4.png)
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code42.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code42.png)
 
 
 5. Build CNN model , minimize loss and find out accuracy
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code5.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code5.png)
 
 6. Define RNN or LSTM
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code6.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code6.png)
 
 7. Build  RNN/LSTM Model minimize loss, find out accuracy
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code7.PNG)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code7.png)
