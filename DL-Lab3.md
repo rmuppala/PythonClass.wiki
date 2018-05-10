@@ -59,3 +59,20 @@ review.pos.txt
 review.neg.txt
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/neg.png)
+
+## Parameters:
+Hyper parameters batch size, epochs, learning rate, drop out
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/parameters.png)
+
+Activation function – ReLu , Pooling – Maximum pooling for CNN
+
+## Evaluation and Discussion::
+
+Tried with epochs 100, 200. Batch size 64, 128 . Learning rate 0.001, 0.004. Not found much difference
+
+Conclusion:
+
+For the data I have used all CNN, RNN, LSTM got close accuracy
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/Model_accuracy.png)
