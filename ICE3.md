@@ -18,7 +18,7 @@ Modified code
  env = gym.make('MountainCar-v0')
 
 
-My lap top resources 100 episodes taking time, scores not changed much
+With my top resources I could able to run 100 episodes taking time, scores not changed much
 
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/ICE3/car2.PNG)
