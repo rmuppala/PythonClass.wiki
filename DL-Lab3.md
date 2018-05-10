@@ -20,7 +20,6 @@ Objectives:  Use Amazon baby products review data, crated rating 5,4 as positive
 
 3.	Define weight, bias. Define loss, accuracy.
 
-
 ![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code3.PNG)
 
 4. Define CNN. Define activation , max pool , optimizer for CNN
