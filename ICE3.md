@@ -18,7 +18,10 @@ Modified code
  env = gym.make('MountainCar-v0')
 
 
-With my top resources I could able to run 100 episodes taking time, scores 199, agent.epsilon - 0.63
-
+Ran 100  scores 199, agent.epsilon - 0.63
+for 2000 episodes scores 199, agent.epsilon -  0.0099
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/ICE3/car2.PNG)
+
+
+![](https://github.com/rmuppala/PythonClass/blob/master/ICE3/car3.PNG)
