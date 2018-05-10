@@ -71,7 +71,7 @@ Activation function – ReLu , Pooling – Maximum pooling for CNN
 
 Tried with epochs 100, 200. Batch size 64, 128 . Learning rate 0.001, 0.004. Not found much difference
 
-Conclusion:
+## Conclusion:
 
 For the data I have used all CNN, RNN, LSTM got close accuracy
 
