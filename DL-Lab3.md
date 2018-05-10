@@ -75,4 +75,4 @@ Conclusion:
 
 For the data I have used all CNN, RNN, LSTM got close accuracy
 
-![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/Model_accuracy.png)
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/Model_accuracy.PNG)
