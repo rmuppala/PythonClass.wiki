@@ -40,3 +40,22 @@ Objectives:  Use Amazon baby products review data, crated rating 5,4 as positive
 7. Build  RNN/LSTM Model minimize loss, find out accuracy
 
 ![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/code7.png)
+
+## WorkFlow:
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/workflow.png)
+
+
+## Data Sets:
+
+ Amazon baby review data, Defined 2 classifications positive and negative. Divided summary for rating 4,5 as positive and 1,2 rating as negative 
+ 
+ https://www.kaggle.com/roopalik/amazon-baby-dataset/data
+ https://github.com/rmuppala/PythonClass/tree/master/DL%20Lab3/Source/data/reviewdata
+
+review.pos.txt
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/pos.png)
+
+review.neg.txt
+
+![](https://github.com/rmuppala/PythonClass/blob/master/DL%20Lab3/Documentation/neg.png)
